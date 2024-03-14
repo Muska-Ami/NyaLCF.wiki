@@ -1,1 +1,1 @@
-Nya LoCyanFrp! Wiki 使用 (CC-BY-SA 4.0)[https://creativecommons.org/licenses/by-sa/4.0/] 协议授权。
+Nya LoCyanFrp! Wiki 使用 [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 协议授权。
