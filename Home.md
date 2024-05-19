@@ -1,3 +1,7 @@
+# 我们已经迁移到新的网站了
+
+<https://docs-nyalcf.1l1.icu>
+
 ## Nya LoCyanFrp! 乐青映射启动器
 
 - [使用指南](使用指南)
